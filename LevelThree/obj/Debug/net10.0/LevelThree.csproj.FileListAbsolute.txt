@@ -1,0 +1,14 @@
+/home/developer/Projects/LevelThree/bin/Debug/net10.0/LevelThree
+/home/developer/Projects/LevelThree/bin/Debug/net10.0/LevelThree.deps.json
+/home/developer/Projects/LevelThree/bin/Debug/net10.0/LevelThree.runtimeconfig.json
+/home/developer/Projects/LevelThree/bin/Debug/net10.0/LevelThree.dll
+/home/developer/Projects/LevelThree/bin/Debug/net10.0/LevelThree.pdb
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.GeneratedMSBuildEditorConfig.editorconfig
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.AssemblyInfoInputs.cache
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.AssemblyInfo.cs
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.csproj.CoreCompileInputs.cache
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.dll
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/refint/LevelThree.dll
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.pdb
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/LevelThree.genruntimeconfig.cache
+/home/developer/Projects/LevelThree/obj/Debug/net10.0/ref/LevelThree.dll

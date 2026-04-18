@@ -1,0 +1,14 @@
+/home/developer/Projects/LevelTwo/bin/Debug/net10.0/LevelTwo
+/home/developer/Projects/LevelTwo/bin/Debug/net10.0/LevelTwo.deps.json
+/home/developer/Projects/LevelTwo/bin/Debug/net10.0/LevelTwo.runtimeconfig.json
+/home/developer/Projects/LevelTwo/bin/Debug/net10.0/LevelTwo.dll
+/home/developer/Projects/LevelTwo/bin/Debug/net10.0/LevelTwo.pdb
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.GeneratedMSBuildEditorConfig.editorconfig
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.AssemblyInfoInputs.cache
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.AssemblyInfo.cs
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.csproj.CoreCompileInputs.cache
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.dll
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/refint/LevelTwo.dll
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.pdb
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/LevelTwo.genruntimeconfig.cache
+/home/developer/Projects/LevelTwo/obj/Debug/net10.0/ref/LevelTwo.dll

@@ -1,0 +1,14 @@
+/home/developer/Projects/LevelFour/bin/Debug/net10.0/LevelFour
+/home/developer/Projects/LevelFour/bin/Debug/net10.0/LevelFour.deps.json
+/home/developer/Projects/LevelFour/bin/Debug/net10.0/LevelFour.runtimeconfig.json
+/home/developer/Projects/LevelFour/bin/Debug/net10.0/LevelFour.dll
+/home/developer/Projects/LevelFour/bin/Debug/net10.0/LevelFour.pdb
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.GeneratedMSBuildEditorConfig.editorconfig
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.AssemblyInfoInputs.cache
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.AssemblyInfo.cs
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.csproj.CoreCompileInputs.cache
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.dll
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/refint/LevelFour.dll
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.pdb
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/LevelFour.genruntimeconfig.cache
+/home/developer/Projects/LevelFour/obj/Debug/net10.0/ref/LevelFour.dll

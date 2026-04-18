@@ -1,0 +1,14 @@
+/home/developer/Projects/LevelOne/bin/Debug/net10.0/LevelOne
+/home/developer/Projects/LevelOne/bin/Debug/net10.0/LevelOne.deps.json
+/home/developer/Projects/LevelOne/bin/Debug/net10.0/LevelOne.runtimeconfig.json
+/home/developer/Projects/LevelOne/bin/Debug/net10.0/LevelOne.dll
+/home/developer/Projects/LevelOne/bin/Debug/net10.0/LevelOne.pdb
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.GeneratedMSBuildEditorConfig.editorconfig
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.AssemblyInfoInputs.cache
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.AssemblyInfo.cs
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.csproj.CoreCompileInputs.cache
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.dll
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/refint/LevelOne.dll
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.pdb
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/LevelOne.genruntimeconfig.cache
+/home/developer/Projects/LevelOne/obj/Debug/net10.0/ref/LevelOne.dll
