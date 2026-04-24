@@ -1,0 +1,17 @@
+GET http://localhost:5240/games
+
+###
+
+GET http://localhost:5240/games/5
+
+###
+
+POST http://localhost:5240/games
+Content-Type: application/json
+
+{
+    "title": "The Legend of Ram",
+    "genre": "Action-adventure",
+    "price": 59.99,
+    "date": "2017-03-03"
+}
