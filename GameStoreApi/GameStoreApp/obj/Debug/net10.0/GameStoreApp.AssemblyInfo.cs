@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GameStoreApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b731bd4cfcbcdb7699565ec7fcba407b3e482f3f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84da7fc451590fba28ee78dde7c008a75012eb5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("GameStoreApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GameStoreApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

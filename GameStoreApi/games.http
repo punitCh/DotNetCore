@@ -2,7 +2,7 @@ GET http://localhost:5240/games
 
 ###
 
-GET http://localhost:5240/games/5
+GET http://localhost:5240/games/3
 
 ###
 
@@ -10,8 +10,22 @@ POST http://localhost:5240/games
 Content-Type: application/json
 
 {
-    "title": "The Legend of Ram",
+    "title": " ",
     "genre": "Action-adventure",
     "price": 59.99,
     "date": "2017-03-03"
 }
+
+###
+PUT http://localhost:5240/games/5
+Content-Type: application/json
+
+{
+    "title": " ",
+    "genre": "Strategy",
+    "price": 67.87,
+    "date": "2026-04-12"
+}
+
+###
+DELETE http://localhost:5240/games/1
